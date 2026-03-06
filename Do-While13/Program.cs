@@ -1,0 +1,1 @@
+﻿Console.WriteLine("Contar números hasta qeu ingrese el 0");
